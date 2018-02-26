@@ -9,6 +9,8 @@ Oltre alla procedura guidata , utile per effettuare la connessione alla rete da 
           (PiProxy) alla quale ci si potrà collegare per gestire il dispositivo in locale
 - ACCESS POINT: Viene creata una rete (PiProxy) alla quale ci si può collegare per gestire il dispositivo.
 
+______________
+
 [ENG]
 
 Wifi manager is a browser-based tools dedicated to Raspberry P zero and Raspberry Pi 3 devices.
